@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#050810">
+  <meta name="description" content="shitingzhang 的个人主页。一场关于好奇心与轨道的互动实验。">
+  <title>离线轨道 — shitingzhang</title>
+  <link rel="preload" as="image" href="./assets/orbit.jpg">
+  <link rel="stylesheet" href="./site.css">
+  <script src="./site.js" defer></script>
+</head>
+<body data-scene="signal">
+  <a class="skip-link" href="#main">跳到内容</a>
+  <header class="site-header">
+    <a class="brand" href="#signal" aria-label="离线轨道，返回开场">
+      <span class="orbit-mark" aria-hidden="true"></span>
+      <span>离线轨道<span lang="en">OFFLINE ORBIT</span></span>
+    </a>
+    <nav class="chapters" aria-label="章节">
+      <a href="#signal" aria-current="location">开场</a>
+      <a href="#orbit">实验</a>
+      <a href="#next">下一站</a>
+    </nav>
+    <a class="github-link" href="https://github.com/shitingzhang">GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <div class="backdrops" aria-hidden="true">
+    <div class="backdrop backdrop-signal">
+      <div class="hero-photo"></div>
+    </div>
+    <div class="backdrop backdrop-orbit"></div>
+    <div class="backdrop backdrop-next"></div>
+  </div>
+
+  <main id="main" tabindex="-1">
+    <section class="scene signal" id="signal" aria-labelledby="signal-title">
+      <div class="scene-inner signal-inner">
+        <div class="scene-copy">
+          <p class="eyebrow"><span class="signal-light"></span>SHITINGZHANG <span aria-hidden="true">/</span> 个人主页</p>
+          <h1 id="signal-title">好奇心，<br>自有轨道<span class="period">。</span></h1>
+          <p class="description">一场可以亲手改变轨道的网页实验。</p>
+          <a class="button button-light" href="#orbit">进入实验 <span class="arrow-down" aria-hidden="true">↓</span></a>
+        </div>
+        <div class="scene-base" aria-hidden="true">
+          <span class="scroll-hint"><i></i> 滚动探索</span>
+          <span class="key-hint">也可用 <kbd>↑</kbd> <kbd>↓</kbd> 切换</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene lab" id="orbit" aria-labelledby="orbit-title">
+      <div class="scene-inner lab-inner">
+        <div class="scene-copy">
+          <p class="eyebrow"><span class="signal-light"></span>轨道实验</p>
+          <h2 id="orbit-title">改变轨道<span class="period">。</span></h2>
+          <p class="description">选一种运动方式。拖动图形或滑块，转动整个轨道。</p>
+          <div class="lab-controls" hidden>
+            <div class="mode-switch" role="group" aria-label="运动方式">
+              <button type="button" data-mode="steady" aria-pressed="true">平稳</button>
+              <button type="button" data-mode="resonance" aria-pressed="false">共振</button>
+              <button type="button" data-mode="wander" aria-pressed="false">漫游</button>
+            </div>
+            <label class="tilt">
+              <span>观察角度</span>
+              <input id="tilt" type="range" min="-90" max="90" step="1" value="0">
+              <output for="tilt">0°</output>
+            </label>
+          </div>
+        </div>
+        <figure class="orbit-figure">
+          <canvas id="orbit-canvas" role="img" aria-label="一束光点沿着相交的椭圆轨道运行，轨道可以通过观察角度滑块旋转。"></canvas>
+        </figure>
+      </div>
+    </section>
+
+    <section class="scene next" id="next" aria-labelledby="next-title">
+      <div class="scene-inner next-inner">
+        <div class="scene-copy">
+          <p class="eyebrow"><span class="signal-light"></span>下一站</p>
+          <h2 id="next-title">跟着好奇心<br>继续走<span class="period">。</span></h2>
+          <p class="description">在 GitHub 找到我。</p>
+          <div class="actions">
+            <a class="button button-light" href="https://github.com/shitingzhang">@shitingzhang <span aria-hidden="true">↗</span></a>
+            <a class="button button-ghost" href="#signal">回到开场 <span aria-hidden="true">↑</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
